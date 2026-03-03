@@ -1,0 +1,7 @@
+service : {
+  checkBalance: () -> (float64) query;
+  compoundInterest: () -> () oneway;
+  greet: (name: text) -> (text) query;
+  topUP: (deposit: float64) -> (float64);
+  withdraw: (amount: float64) -> (float64);
+}
